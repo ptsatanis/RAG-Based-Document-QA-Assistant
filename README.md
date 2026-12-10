@@ -12,6 +12,7 @@ An interactive Retrieval-Augmented Generation (RAG) application that enables use
   <img src="https://img.shields.io/badge/Google-Gemini-4285F4?logo=google" alt="Google Gemini"/>
   <img src="https://img.shields.io/badge/Gradio-Interface-FF7C00?logo=gradio" alt="Gradio"/>
 </p>
+
 🚀 Overview
 
 This project implements a complete RAG pipeline that combines semantic search with Large Language Models (LLMs) to provide accurate, document-grounded answers.
@@ -19,6 +20,7 @@ This project implements a complete RAG pipeline that combines semantic search wi
 Instead of relying solely on the LLM's pretrained knowledge, the application retrieves relevant passages from uploaded PDFs and uses them as context when generating responses.
 
 The application also maintains conversational history, allowing users to ask follow-up questions while preserving context.
+
 ✨ Features
 
     📂 PDF Upload: Upload and process PDF documents for question answering.
@@ -135,6 +137,7 @@ Open the local Gradio URL displayed in your terminal to access the application.
 
 📸 Application Screenshots
 
+### 1. Main Interface
 
 <p align="center">
   <img src="screenshots/chatbot.png" width="800" alt="Main Interface"/>
@@ -145,16 +148,19 @@ Open the local Gradio URL displayed in your terminal to access the application.
   <img src="screenshots/chatbot2.png" width="800" alt="Question Answering Example"/>
 </p>
 
+### 2. Document Upload
 
 <p align="center">
   <img src="screenshots/doc_upload2.png" width="800" alt="Upload Documents"/>
 </p>
 
+### 3. View and Delete Documents
 
 <p align="center">
   <img src="screenshots/doc_manager.png" width="800" alt="View and Delete Documents"/>
 </p>
 
+### 4. Settings
 
 <p align="center">
   <img src="screenshots/settings.png" width="800" alt="Edit Model's Temperature and Number of Chunks"/>
