@@ -131,3 +131,21 @@ Open the local Gradio URL displayed in your terminal to access the application.
     Review the source citations and page references.
     Ask follow-up questions using the conversational history.
     Manage your indexed documents by listing or deleting them.
+
+
+📸 Application Screenshots
+
+Screenshots of the application will be added here.
+
+<!-- Replace the placeholders below with actual screenshots -->
+
+<!--
+<p align="center">
+  <img src="screenshots/chatbot.png" width="800" alt="Main Interface"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/chatbot2.png" width="800" alt="Question Answering Example"/>
+</p>
+
+-->
