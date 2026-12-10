@@ -78,3 +78,50 @@ The application follows a Retrieval-Augmented Generation workflow:
     Semantic Retrieval: Retrieve the most relevant document chunks using similarity search.
     Answer Generation: Send retrieved context, the question, and conversational history to Google Gemini.
     Response Generation: Display the generated answer alongside source citations and page references.
+
+
+⚙️ Installation & Setup
+1. Clone the Repository
+bash
+
+git clone https://github.com/YOUR_USERNAME/RAG-Based-Document-QA-Assistant.git
+
+cd RAG-Based-Document-QA-Assistant
+
+2. Create a Virtual Environment
+bash
+
+python -m venv venv
+
+Activate the environment:
+
+Windows:
+bash
+
+venv\Scripts\activate
+
+Linux / macOS:
+bash
+
+source venv/bin/activate
+
+3. Install Dependencies
+bash
+
+pip install -r requirements.txt
+
+4. Configure API Key
+
+Create a .env file in the root directory:
+env
+
+GOOGLE_API_KEY=your_google_gemini_api_key
+
+Obtain your API key from Google AI Studio.
+
+5. Run the Application
+bash
+
+python gradio_app.py
+
+Open the local Gradio URL displayed in your terminal to access the application.
