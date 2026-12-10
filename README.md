@@ -147,5 +147,3 @@ Screenshots of the application will be added here.
 <p align="center">
   <img src="screenshots/chatbot2.png" width="800" alt="Question Answering Example"/>
 </p>
-
--->
