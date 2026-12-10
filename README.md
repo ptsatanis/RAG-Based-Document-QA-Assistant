@@ -36,3 +36,20 @@ The application also maintains conversational history, allowing users to ask fol
 🏗️ System Architecture
 
 The application follows a Retrieval-Augmented Generation workflow:
+
+flowchart TD
+    A[PDF Documents] --> B[Text Extraction]
+    B --> C[Text Chunking]
+    C --> D[Embedding Generation]
+    D --> E[(ChromaDB Vector Store)]
+
+    F[User Question] --> G[Query Embedding]
+    G --> H[Semantic Retrieval]
+    E --> H
+
+    H --> I[Relevant Document Chunks]
+    I --> J[Context + Conversation History]
+    K[User Question] --> J
+    J --> L[Google Gemini LLM]
+    L --> M[Generated Answer]
+    M --> N[Source Citations & Page References]
