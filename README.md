@@ -55,3 +55,26 @@ The application follows a Retrieval-Augmented Generation workflow:
     J --> L[Google Gemini LLM]
     L --> M[Generated Answer]
     M --> N[Source Citations & Page References]
+
+
+🔄 RAG Pipeline
+
+    Document Ingestion: Users upload PDF documents through the Gradio interface.
+    Text Extraction: Extract textual content from uploaded PDFs.
+    Text Chunking: Divide extracted text into smaller, overlapping chunks.
+    Embedding Generation: Convert chunks into semantic vector representations using Hugging Face Sentence Transformers.
+    Vector Storage: Store embeddings and document metadata in ChromaDB.
+    Query Processing: Convert the user's question into an embedding.
+    Semantic Retrieval: Retrieve the most relevant document chunks using similarity search.
+    Answer Generation: Send retrieved context, the question, and conversational history to Google Gemini.
+    Response Generation: Display the generated answer alongside source citations and page references.🔄 RAG Pipeline
+
+    Document Ingestion: Users upload PDF documents through the Gradio interface.
+    Text Extraction: Extract textual content from uploaded PDFs.
+    Text Chunking: Divide extracted text into smaller, overlapping chunks.
+    Embedding Generation: Convert chunks into semantic vector representations using Hugging Face Sentence Transformers.
+    Vector Storage: Store embeddings and document metadata in ChromaDB.
+    Query Processing: Convert the user's question into an embedding.
+    Semantic Retrieval: Retrieve the most relevant document chunks using similarity search.
+    Answer Generation: Send retrieved context, the question, and conversational history to Google Gemini.
+    Response Generation: Display the generated answer alongside source citations and page references.
