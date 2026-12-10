@@ -1,3 +1,38 @@
 # RAG-Based-Document-QA-Assistant
 An interactive RAG-based PDF Question Answering Assistant using LangChain, Hugging Face Sentence Transformers, ChromaDB, Google Gemini, and Gradio.
 
+📄 RAG-Based Document QA Assistant
+
+An interactive Retrieval-Augmented Generation (RAG) application that enables users to upload PDF documents and ask questions using natural language. The system retrieves relevant information from uploaded documents and leverages Google Gemini to generate context-aware answers with source citations.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python" alt="Python"/>
+  <img src="https://img.shields.io/badge/LangChain-Framework-green" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-orange" alt="ChromaDB"/>
+  <img src="https://img.shields.io/badge/Google-Gemini-4285F4?logo=google" alt="Google Gemini"/>
+  <img src="https://img.shields.io/badge/Gradio-Interface-FF7C00?logo=gradio" alt="Gradio"/>
+</p>
+🚀 Overview
+
+This project implements a complete RAG pipeline that combines semantic search with Large Language Models (LLMs) to provide accurate, document-grounded answers.
+
+Instead of relying solely on the LLM's pretrained knowledge, the application retrieves relevant passages from uploaded PDFs and uses them as context when generating responses.
+
+The application also maintains conversational history, allowing users to ask follow-up questions while preserving context.
+✨ Features
+
+    📂 PDF Upload: Upload and process PDF documents for question answering.
+    🔍 Semantic Search: Retrieve relevant document passages using vector similarity.
+    🧩 Text Chunking: Split documents into smaller, overlapping chunks for efficient retrieval.
+    🤗 Hugging Face Embeddings: Generate semantic embeddings using Sentence Transformers.
+    🗄️ Persistent Vector Storage: Store document embeddings using ChromaDB.
+    🤖 Google Gemini Integration: Generate context-grounded responses using an LLM.
+    💬 Conversational Memory: Maintain conversation history for contextual follow-up questions.
+    📑 Source Citations: Display retrieved sources with page references.
+    ⚙️ Configurable Retrieval: Adjust retrieval parameters to control the number of relevant chunks.
+    🗂️ Document Management: Index, list, and delete stored documents.
+    🖥️ Interactive UI: User-friendly interface built with Gradio.
+
+🏗️ System Architecture
+
+The application follows a Retrieval-Augmented Generation workflow:
