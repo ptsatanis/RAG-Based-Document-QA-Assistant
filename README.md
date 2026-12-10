@@ -118,3 +118,16 @@ Obtain your API key from Google AI Studio.
         python gradio_app.py
 
 Open the local Gradio URL displayed in your terminal to access the application.
+
+
+💻 How to Use
+
+    Launch the application.
+    Upload your PDF document(s).
+    Index the documents to extract text, generate embeddings, and store them in ChromaDB.
+    Enter a question related to your documents.
+    Configure retrieval parameters if needed.
+    Submit your question and receive an AI-generated answer.
+    Review the source citations and page references.
+    Ask follow-up questions using the conversational history.
+    Manage your indexed documents by listing or deleting them.
