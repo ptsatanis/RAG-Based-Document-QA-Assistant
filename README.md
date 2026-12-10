@@ -37,7 +37,9 @@ The application also maintains conversational history, allowing users to ask fol
 
 The application follows a Retrieval-Augmented Generation workflow:
 
-flowchart TD
+
+    flowchart TD
+
     A[PDF Documents] --> B[Text Extraction]
     B --> C[Text Chunking]
     C --> D[Embedding Generation]
