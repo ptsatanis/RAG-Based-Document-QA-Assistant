@@ -157,7 +157,7 @@ Open the local Gradio URL displayed in your terminal to access the application.
 
 
 <p align="center">
-  <img src="screenshots/settings" width="800" alt="Edit Model's Temperature and Number of Chunks"/>
+  <img src="screenshots/settings.png" width="800" alt="Edit Model's Temperature and Number of Chunks"/>
 </p>
 
 
