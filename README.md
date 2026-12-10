@@ -135,25 +135,26 @@ Open the local Gradio URL displayed in your terminal to access the application.
 
 📸 Application Screenshots
 
-Screenshots of the application will be added here.
-
-<!-- Replace the placeholders below with actual screenshots -->
 
 <p align="center">
   <img src="screenshots/chatbot.png" width="800" alt="Main Interface"/>
 </p>
 
+
 <p align="center">
   <img src="screenshots/chatbot2.png" width="800" alt="Question Answering Example"/>
 </p>
+
 
 <p align="center">
   <img src="screenshots/doc_upload2.png" width="800" alt="Upload Documents"/>
 </p>
 
+
 <p align="center">
   <img src="screenshots/doc_manager.png" width="800" alt="View and Delete Documents"/>
 </p>
+
 
 <p align="center">
   <img src="screenshots/settings" width="800" alt="Edit Model's Temperature and Number of Chunks"/>
