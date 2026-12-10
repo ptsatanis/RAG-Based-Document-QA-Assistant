@@ -139,7 +139,6 @@ Screenshots of the application will be added here.
 
 <!-- Replace the placeholders below with actual screenshots -->
 
-<!--
 <p align="center">
   <img src="screenshots/chatbot.png" width="800" alt="Main Interface"/>
 </p>
@@ -147,3 +146,38 @@ Screenshots of the application will be added here.
 <p align="center">
   <img src="screenshots/chatbot2.png" width="800" alt="Question Answering Example"/>
 </p>
+
+<p align="center">
+  <img src="screenshots/doc_upload2.png" width="800" alt="Upload Documents"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/doc_manager.png" width="800" alt="View and Delete Documents"/>
+</p>
+
+<p align="center">
+  <img src="screenshots/settings" width="800" alt="Edit Model's Temperature and Number of Chunks"/>
+</p>
+
+
+🧠 Key Concepts Demonstrated
+
+    Retrieval-Augmented Generation (RAG)
+    Semantic Search and Vector Similarity
+    Text Embeddings and Sentence Transformers
+    Document Processing and Chunking
+    Vector Database Integration
+    Large Language Model Integration
+    Conversational Question Answering
+    Context-Aware Prompt Engineering
+    Persistent Data Storage
+    Interactive AI Application Development
+
+🔮 Future Improvements
+
+    Support for additional document formats such as DOCX and TXT.
+    Hybrid search combining keyword-based and semantic retrieval.
+    Reranking mechanisms to improve retrieval relevance.
+    Streaming responses for improved user experience.
+    Multi-user support and document access control.
+    Docker containerization and cloud deployment.
